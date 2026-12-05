@@ -1,5 +1,7 @@
-# Popo support
+# Popo support (redirect)
 
-Support and privacy policy pages for Popo (포포의 작은 방 / ポポの小さなお部屋): Korean, Japanese, English.
+Popo's Big Adventure support, terms of use, and privacy policy pages have moved to:
 
-https://miroqaan.github.io/popo-support/
+https://popo.akagiuniverse.com/
+
+This GitHub Pages repository remains live with HTTP 200 and canonical / meta-refresh redirects so older installed app versions continue to work cleanly.
